@@ -1,0 +1,1 @@
+Get information about Apple devices with this npm package.
